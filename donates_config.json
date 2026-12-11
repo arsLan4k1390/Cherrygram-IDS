@@ -1,0 +1,91 @@
+{
+  "visa_usd": {
+    "value": "4278310028377794",
+    "show": true
+  },
+  "mastercard": {
+    "value": "5397170005511325",
+    "show": true
+  },
+  "donationalerts": {
+    "value": "https://dalink.to/cherrygram",
+    "show": true
+  },
+
+  "alfabank": {
+    "value": "4278310028377794",
+    "show": true
+  },
+  "vtb": {
+    "value": "9860100128256904",
+    "show": true
+  },
+  "sber": {
+    "value": "2204120134366927",
+    "show": false
+  },
+  "mir": {
+    "value": "2204120134366927",
+    "show": false
+  },
+  "tbank": {
+    "value": "9860100128256904",
+    "show": true
+  },
+  "yoomoney": {
+    "value": "4100116983696293",
+    "show": false
+  },
+
+  "humo": {
+    "value": "9860100128256904",
+    "show": true
+  },
+  "uzcard": {
+    "value": "5614683588301333",
+    "show": true
+  },
+  "uzcard_mir": {
+    "value": "5614683516520707",
+    "show": true
+  },
+
+  "tonkeeper_ton": {
+    "value": "UQBG--q68OfxTQNE_-wcWIWTWxSSL1GxYGUW75CyrTrTUUCT",
+    "show": true
+  },
+  "tonkeeper_usdt": {
+    "value": "UQBG--q68OfxTQNE_-wcWIWTWxSSL1GxYGUW75CyrTrTUUCT",
+    "show": true
+  },
+
+  "wallet_ton": {
+    "value": "UQCK2zt2pHa9ag-lUFTCuvsxW4lqPmkX6eSYFhS5xCKBwKAN",
+    "show": true
+  },
+  "wallet_usdt": {
+    "value": "UQCK2zt2pHa9ag-lUFTCuvsxW4lqPmkX6eSYFhS5xCKBwKAN",
+    "show": true
+  },
+  "wallet_btc": {
+    "value": "bc1ql4f7nuxv44y6tc72zy5z4h2sucqzk93nnmpyrl",
+    "show": true
+  },
+
+  "binance_id": {
+    "value": "220943480",
+    "show": true
+  },
+  "binance_btc": {
+    "value": "1Pr6GqqWakgKWW1nDjVyHUYo1AcWbSN453",
+    "show": true
+  },
+  "binance_eth": {
+    "value": "0xa8392346f426443ef7e3d98047bace6dbcc0e7d8",
+    "show": false
+  },
+  "binance_usdt": {
+    "value": "TKnPT5rojMf851ejov2Xu4pxKcMfSh4Ws9",
+    "show": true
+  }
+}
