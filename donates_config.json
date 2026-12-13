@@ -13,7 +13,7 @@
   },
 
   "alfabank": {
-    "value": "4278310028377794",
+    "value": "9860100128256904",
     "show": true
   },
   "vtb": {
@@ -69,7 +69,7 @@
   },
   "wallet_btc": {
     "value": "bc1ql4f7nuxv44y6tc72zy5z4h2sucqzk93nnmpyrl",
-    "show": true
+    "show": false
   },
 
   "binance_id": {
@@ -78,7 +78,7 @@
   },
   "binance_btc": {
     "value": "1Pr6GqqWakgKWW1nDjVyHUYo1AcWbSN453",
-    "show": true
+    "show": false
   },
   "binance_eth": {
     "value": "0xa8392346f426443ef7e3d98047bace6dbcc0e7d8",
