@@ -52,20 +52,20 @@
 
   "tonkeeper_ton": {
     "value": "UQBG--q68OfxTQNE_-wcWIWTWxSSL1GxYGUW75CyrTrTUUCT",
-    "show": true
+    "show": false
   },
   "tonkeeper_usdt": {
     "value": "UQBG--q68OfxTQNE_-wcWIWTWxSSL1GxYGUW75CyrTrTUUCT",
-    "show": true
+    "show": false
   },
 
   "wallet_ton": {
     "value": "UQCK2zt2pHa9ag-lUFTCuvsxW4lqPmkX6eSYFhS5xCKBwKAN",
-    "show": true
+    "show": false
   },
   "wallet_usdt": {
     "value": "UQCK2zt2pHa9ag-lUFTCuvsxW4lqPmkX6eSYFhS5xCKBwKAN",
-    "show": true
+    "show": false
   },
   "wallet_btc": {
     "value": "bc1ql4f7nuxv44y6tc72zy5z4h2sucqzk93nnmpyrl",
@@ -74,7 +74,7 @@
 
   "binance_id": {
     "value": "220943480",
-    "show": true
+    "show": false
   },
   "binance_btc": {
     "value": "1Pr6GqqWakgKWW1nDjVyHUYo1AcWbSN453",
@@ -86,6 +86,6 @@
   },
   "binance_usdt": {
     "value": "TKnPT5rojMf851ejov2Xu4pxKcMfSh4Ws9",
-    "show": true
+    "show": false
   }
 }
