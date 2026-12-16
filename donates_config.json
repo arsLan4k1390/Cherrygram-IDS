@@ -52,11 +52,11 @@
 
   "tonkeeper_ton": {
     "value": "UQBG--q68OfxTQNE_-wcWIWTWxSSL1GxYGUW75CyrTrTUUCT",
-    "show": false
+    "show": true
   },
   "tonkeeper_usdt": {
     "value": "UQBG--q68OfxTQNE_-wcWIWTWxSSL1GxYGUW75CyrTrTUUCT",
-    "show": false
+    "show": true
   },
 
   "wallet_ton": {
@@ -74,7 +74,7 @@
 
   "binance_id": {
     "value": "220943480",
-    "show": false
+    "show": true
   },
   "binance_btc": {
     "value": "1Pr6GqqWakgKWW1nDjVyHUYo1AcWbSN453",
@@ -86,6 +86,6 @@
   },
   "binance_usdt": {
     "value": "TKnPT5rojMf851ejov2Xu4pxKcMfSh4Ws9",
-    "show": false
+    "show": true
   }
 }
