@@ -36,6 +36,10 @@
     "value": "4100116983696293",
     "show": false
   },
+  "boosty": {
+    "value": "https://boosty.to/cherrygram/donate",
+    "show": true
+  },
 
   "humo": {
     "value": "9860100128256904",
