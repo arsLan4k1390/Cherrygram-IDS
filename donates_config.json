@@ -42,7 +42,7 @@
   },
 
   "humo": {
-    "value": "9860100128256904",
+    "value": "9860601101907777",
     "show": true
   },
   "uzcard": {
@@ -51,7 +51,7 @@
   },
   "uzcard_mir": {
     "value": "5614683516520707",
-    "show": true
+    "show": false
   },
 
   "tonkeeper_ton": {
