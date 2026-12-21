@@ -9,7 +9,7 @@
   },
   "donationalerts": {
     "value": "https://boosty.to/cherrygram/donate",
-    "show": false
+    "show": true
   },
 
   "alfabank": {
@@ -38,7 +38,7 @@
   },
   "boosty": {
     "value": "https://boosty.to/cherrygram/donate",
-    "show": false
+    "show": true
   },
 
   "humo": {
