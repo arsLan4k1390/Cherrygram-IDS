@@ -5,12 +5,8 @@
   "always_show_adsgram_in_chats": true,
 
   "use_braille_spoiler": false,
-  "videomessages_resolution": 512,
   "min_cherry_version": "11.7.0",
   "min_cherry_version_gp": "11.7.0",
-
-  "humo_card_number": "9860100128256904",
-  "tbank_card_number": "9860100128256904",
 
   "allow_use_safestars": true,
   "safe_stars_URL": "https://safe-stars.com/?partner=cherrygram",
@@ -30,7 +26,7 @@
   "allow_commands_listener": true,
 
   "show_proxy_in_settings": true,
-  "proxy_link_in_settings": "https://t.me/proxy?server=cdn.divpal.com&port=8443&secret=dd71889eb517157210d61df330a5f11d95",
+  "proxy_link_in_settings": "https://t.me/proxy?server=edge.turboass.live&port=443&secret=ee51116f4018a2b3dfc9bda286c52afe9f656467652e747572626f6173732e6c697665",
 
   "show_deleted_gifts": false,
   "deleted_gifts_config_url": "https://gitlab.com/arsLan4k1390/Cherrygram-IDS/-/raw/main/gift_list.json?inline=false",
